@@ -148,4 +148,4 @@ week2-multi-sensor-data-logger/
 
 ## Author
 
-COOL — Embedded Systems Internship, Week 2 Mini Project
+Kameshwaran M, BE Electronics and Communication Engineering
